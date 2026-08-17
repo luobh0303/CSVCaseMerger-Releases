@@ -1,0 +1,6 @@
+release-assets/
+*.exe
+*.zip
+SHA256SUMS.txt
+.DS_Store
+Thumbs.db
